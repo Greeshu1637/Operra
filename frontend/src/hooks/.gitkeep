@@ -1,0 +1,16 @@
+/**
+ * Operra Frontend — Custom React Hooks
+ * =====================================
+ * Reusable stateful logic extracted from components.
+ *
+ * Examples (to be created):
+ *   - useAuth.js         — current user, login/logout helpers
+ *   - useFetch.js        — generic data-fetching with loading/error states
+ *   - useDebounce.js     — debounced input for search fields
+ *   - useLocalStorage.js — persisted preferences
+ *   - useQRScanner.js    — camera-based QR scanning for attendance
+ *
+ * Hooks encapsulate side effects; components stay declarative.
+ */
+
+// Custom hooks will be implemented in a future iteration.

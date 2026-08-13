@@ -1,0 +1,18 @@
+# Operra — Machine Learning
+# ==========================
+# ML pipelines, experiments, and model artifacts for future AI features.
+#
+# Planned capabilities:
+#   - Complaint categorization and priority prediction
+#   - Mess demand forecasting
+#   - Anomaly detection in attendance patterns
+#   - Hostel maintenance scheduling optimization
+#
+# Recommended structure:
+#   notebooks/    — exploratory analysis (Jupyter)
+#   pipelines/    — reproducible training/inference scripts
+#   models/       — serialized model weights (gitignored)
+#   configs/      — hyperparameters and experiment configs
+#   evaluation/   — metrics, confusion matrices, reports
+#
+# ML code is decoupled from the Flask API; expose models via backend/services/.

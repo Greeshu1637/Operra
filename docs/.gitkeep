@@ -1,0 +1,12 @@
+# Operra — Documentation
+# ========================
+# Architecture decisions, API specifications, and operational runbooks.
+#
+# Planned documents:
+#   architecture.md    — system overview, component diagram, data flow
+#   api-spec.md        — REST endpoint contracts (request/response schemas)
+#   deployment.md      — production deployment and CI/CD guide
+#   contributing.md    — coding standards and PR workflow
+#   adr/               — Architecture Decision Records (numbered ADRs)
+#
+# Keep docs close to the code they describe; update when schemas change.

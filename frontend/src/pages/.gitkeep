@@ -1,0 +1,19 @@
+/**
+ * Operra Frontend — Page Components
+ * ====================================
+ * Route-level views — one file (or folder) per major screen.
+ *
+ * Planned pages (examples):
+ *   - Dashboard.jsx
+ *   - StudentServices.jsx
+ *   - MessOperations.jsx
+ *   - HostelMaintenance.jsx
+ *   - Complaints.jsx
+ *   - Attendance.jsx
+ *   - Analytics.jsx
+ *   - Login.jsx, Settings.jsx
+ *
+ * Pages compose layouts/ and components/; they fetch data via services/ and hooks/.
+ */
+
+// Page components will be implemented in a future iteration.

@@ -1,0 +1,14 @@
+/**
+ * Operra Frontend — Layout Shells
+ * ================================
+ * Structural wrappers that define page chrome (header, sidebar, footer).
+ *
+ * Examples (to be created):
+ *   - MainLayout.jsx    — authenticated app shell with sidebar
+ *   - AuthLayout.jsx    — centered layout for login/register
+ *   - AdminLayout.jsx   — admin-specific navigation
+ *
+ * Layouts receive children (the active page) and render consistent navigation.
+ */
+
+// Layout components will be implemented in a future iteration.

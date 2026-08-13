@@ -1,0 +1,3 @@
+# Jinja2 HTML templates (if server-rendered pages are needed).
+# The primary UI is the React SPA in frontend/; use templates sparingly
+# (e.g., email previews, admin exports, error pages).

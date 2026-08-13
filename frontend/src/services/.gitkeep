@@ -1,0 +1,17 @@
+/**
+ * Operra Frontend — API Services
+ * ================================
+ * HTTP client layer for communicating with the Flask backend.
+ *
+ * Examples (to be created):
+ *   - api.js           — axios/fetch instance with base URL and interceptors
+ *   - authService.js   — login, logout, token management
+ *   - studentService.js
+ *   - messService.js
+ *   - complaintService.js
+ *   - attendanceService.js
+ *
+ * Services return parsed data; they do NOT manage React state.
+ */
+
+// API service modules will be implemented in a future iteration.

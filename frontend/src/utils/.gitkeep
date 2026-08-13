@@ -1,0 +1,15 @@
+/**
+ * Operra Frontend — Utility Functions
+ * ====================================
+ * Pure helper functions with no React or DOM dependencies.
+ *
+ * Examples (to be created):
+ *   - formatDate.js    — locale-aware date/time formatting
+ *   - validators.js    — client-side form validation rules
+ *   - constants.js     — API endpoints, role names, status enums
+ *   - cn.js            — Tailwind class-name merger (clsx + tailwind-merge)
+ *
+ * Keep functions small, pure, and well-tested.
+ */
+
+// Utility modules will be implemented in a future iteration.

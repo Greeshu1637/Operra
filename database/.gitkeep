@@ -1,0 +1,11 @@
+# Operra — Database Directory
+# ==============================
+# Houses database-related artifacts separate from ORM models in backend/models/.
+#
+# Planned contents:
+#   migrations/     — Alembic/Flask-Migrate revision scripts
+#   seeds/          — Initial data loaders (roles, admin user, sample records)
+#   schemas/        — SQL DDL reference scripts and ER diagrams
+#   backups/        — Local backup dumps (gitignored)
+#
+# Connection configuration lives in backend/.env (see .env.example).

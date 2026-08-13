@@ -1,0 +1,14 @@
+/**
+ * Operra Frontend — React Context Providers
+ * ==========================================
+ * Global state shared across the component tree without prop drilling.
+ *
+ * Examples (to be created):
+ *   - AuthContext.jsx        — authenticated user and permissions
+ *   - ThemeContext.jsx       — light/dark mode preference
+ *   - NotificationContext.jsx — toast/alert queue
+ *
+ * Pair each context with a custom hook in hooks/ for ergonomic consumption.
+ */
+
+// Context providers will be implemented in a future iteration.

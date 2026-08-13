@@ -1,0 +1,2 @@
+# Static assets served directly by Flask (CSS, JS bundles, uploaded files).
+# Place compiled frontend assets here for production deployment, or use a CDN.

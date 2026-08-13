@@ -1,0 +1,15 @@
+/**
+ * Operra Frontend — Reusable Components
+ * ======================================
+ * Shared, composable UI building blocks used across multiple pages.
+ *
+ * Examples (to be created):
+ *   - Button, Input, Modal, Table, Card
+ *   - Navbar, Sidebar, Footer
+ *   - QRScanner, ComplaintForm, AttendanceBadge
+ *   - Chart wrappers for analytics dashboards
+ *
+ * Keep components presentational when possible; lift state to pages/ or context/.
+ */
+
+// Components will be implemented in a future iteration.

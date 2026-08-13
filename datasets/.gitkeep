@@ -1,0 +1,11 @@
+# Operra — Datasets
+# ==================
+# Training, validation, and evaluation data for ML features.
+#
+# Structure (recommended):
+#   raw/         — unprocessed source data (gitignored — may contain PII)
+#   processed/   — cleaned, feature-engineered datasets (gitignored if large)
+#   metadata/    — schema descriptions, data dictionaries, collection notes
+#
+# NEVER commit raw data containing personally identifiable information.
+# See .gitignore for excluded paths.
