@@ -18,7 +18,13 @@ def create_app():
     app.config.from_object(Config)
 
     cors_origins = os.getenv("CORS_ORIGINS", "http://localhost:5173")
-    CORS(app, origins=[origin.strip() for origin in cors_origins.split(",")])
+    CORS(
+        app,
+        origins=[origin.strip() for origin in cors_origins.split(",")],
+        supports_credentials=True,
+        allow_headers=["Content-Type"],
+        methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    )
 
     db.init_app(app)
     register_blueprints(app)
